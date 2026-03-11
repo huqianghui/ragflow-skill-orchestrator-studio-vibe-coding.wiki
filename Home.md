@@ -24,7 +24,7 @@ AI Agent 驱动的智能编排工作室，用于构建数据摄取管道（Data 
 
 ## 项目状态
 
-- **Backend**: 12 个 API 模块, 12 个 ORM 模型, 35 个测试文件
+- **Backend**: 12 个 API 模块, 12 个 ORM 模型, 36 个测试文件
 - **Frontend**: 18 个页面组件, 11 个 E2E 测试
 - **Specs**: 22 个模块规格, 37 个已归档变更
 - **CI/CD**: GitHub Actions → Docker → Azure Container Apps
